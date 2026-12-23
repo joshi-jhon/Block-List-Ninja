@@ -3,7 +3,7 @@
 # Homepage: https://github.com/joshi-jhon/Block-List-Ninja
 # Format: dnsmasq
 # Total domains: 468
-# Last updated: 2026-12-23 22:00 UTC
+# Last updated: 2026-12-23 22:31 UTC
 #
 local=/2wintrade.com/
 local=/5paisaplus.net/

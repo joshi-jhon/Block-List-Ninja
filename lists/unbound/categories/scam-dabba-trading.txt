@@ -3,7 +3,7 @@
 # Homepage: https://github.com/joshi-jhon/Block-List-Ninja
 # Format: unbound
 # Total domains: 9
-# Last updated: 2026-12-23 22:00 UTC
+# Last updated: 2026-12-23 22:31 UTC
 #
 local-zone: "apexcapitaltrading.in." always_nxdomain
 local-zone: "check.taplink.site." always_nxdomain

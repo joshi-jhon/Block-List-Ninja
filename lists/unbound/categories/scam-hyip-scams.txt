@@ -3,7 +3,7 @@
 # Homepage: https://github.com/joshi-jhon/Block-List-Ninja
 # Format: unbound
 # Total domains: 6
-# Last updated: 2026-12-23 22:00 UTC
+# Last updated: 2026-12-23 22:31 UTC
 #
 local-zone: "elitesignallegacy.com." always_nxdomain
 local-zone: "elitesignalshub.com." always_nxdomain
