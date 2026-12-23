@@ -1,8 +1,9 @@
 # Title: Block-List-Ninja — Fake Trading Platforms (Police FIR / Major News Reports)
 # Description: Category list for: Fake Trading Platforms (Police FIR / Major News Reports).
 # Homepage: https://github.com/joshi-jhon/Block-List-Ninja
+# Maintainer: Josiah John (https://josiah-john.com)
 # Format: dnsmasq
 # Total domains: 1
-# Last updated: 2026-12-23 22:31 UTC
+# Last updated: 2026-12-23 22:48 UTC
 #
 local=/proxtrendltd.com/

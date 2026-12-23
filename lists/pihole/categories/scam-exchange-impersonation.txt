@@ -1,9 +1,10 @@
 # Title: Block-List-Ninja — Fake Stock Exchange Impersonation Websites (Bombay HC / NSE)
 # Description: Category list for: Fake Stock Exchange Impersonation Websites (Bombay HC / NSE).
 # Homepage: https://github.com/joshi-jhon/Block-List-Ninja
+# Maintainer: Josiah John (https://josiah-john.com)
 # Format: pihole
 # Total domains: 3
-# Last updated: 2026-12-23 22:31 UTC
+# Last updated: 2026-12-23 22:48 UTC
 #
 nse-india.com
 nseservice.in

@@ -1,9 +1,10 @@
 # Title: Block-List-Ninja — Dabba / Illegal Trading Platforms (NSE)
 # Description: Category list for: Dabba / Illegal Trading Platforms (NSE).
 # Homepage: https://github.com/joshi-jhon/Block-List-Ninja
+# Maintainer: Josiah John (https://josiah-john.com)
 # Format: hosts
 # Total domains: 9
-# Last updated: 2026-12-23 22:31 UTC
+# Last updated: 2026-12-23 22:48 UTC
 #
 0.0.0.0 apexcapitaltrading.in
 0.0.0.0 check.taplink.site

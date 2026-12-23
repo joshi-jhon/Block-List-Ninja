@@ -1,9 +1,10 @@
 # Title: Block-List-Ninja — Fake Broker Impersonation Websites (NSE)
 # Description: Category list for: Fake Broker Impersonation Websites (NSE).
 # Homepage: https://github.com/joshi-jhon/Block-List-Ninja
+# Maintainer: Josiah John (https://josiah-john.com)
 # Format: unbound
 # Total domains: 313
-# Last updated: 2026-12-23 22:31 UTC
+# Last updated: 2026-12-23 22:48 UTC
 #
 local-zone: "5paisaplus.net." always_nxdomain
 local-zone: "5paisapro.biz." always_nxdomain

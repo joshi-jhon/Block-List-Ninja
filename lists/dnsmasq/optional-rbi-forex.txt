@@ -1,9 +1,10 @@
 # Title: Block-List-Ninja — RBI Unauthorised Forex (Optional)
 # Description: RBI Alert List of unauthorised offshore forex platforms in India. Not all entries are proven scams; review before enabling.
 # Homepage: https://github.com/joshi-jhon/Block-List-Ninja
+# Maintainer: Josiah John (https://josiah-john.com)
 # Format: dnsmasq
 # Total domains: 92
-# Last updated: 2026-12-23 22:31 UTC
+# Last updated: 2026-12-23 22:48 UTC
 #
 local=/2wintrade.com/
 local=/admiralmarkets.com/

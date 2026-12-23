@@ -110,6 +110,7 @@ def render_list(
         f"{c} Title: {title}",
         f"{c} Description: {description}",
         f"{c} Homepage: https://github.com/joshi-jhon/Block-List-Ninja",
+        f"{c} Maintainer: Josiah John (https://josiah-john.com)",
         f"{c} Format: {fmt}",
         f"{c} Total domains: {len(domains)}",
         f"{c} Last updated: {updated}",

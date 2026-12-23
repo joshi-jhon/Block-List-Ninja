@@ -4,6 +4,7 @@
 ![Combined Domains](https://img.shields.io/badge/combined%20(with%20RBI)-468-orange)
 ![Formats](https://img.shields.io/badge/formats-5-blue)
 ![Auto Build](https://img.shields.io/badge/auto--build-GitHub%20Actions-success)
+[![Maintainer](https://img.shields.io/badge/maintainer-josiah--john.com-00e676?style=flat)](https://josiah-john.com)
 
 Curated, category-organized DNS & AdBlock lists built for **AdGuard**, **Pi-hole**, **NextDNS**, **uBlock Origin**, **dnsmasq**, **Unbound**, and **hosts** files.
 
@@ -136,6 +137,14 @@ To add domains or categories:
 - Report market impersonations: **[SEBI SCORES](https://scores.sebi.gov.in)** · **[SEBI Market Intelligence](https://mi.sebi.gov.in)**
 - Verify brokers & UPI IDs: **[SEBI Check](https://siportal.sebi.gov.in/intermediary/sebi-check)**
 - Tracked scam Telegram channels (for reporting, not DNS-blocked): **[references/telegram-scam-channels.md](references/telegram-scam-channels.md)**
+
+## Maintainer
+
+Maintained by **[Josiah John](https://josiah-john.com)** — IT Lead, AI & Automation Specialist focused on resilient infrastructure, security hardening, and practical tech tools.
+
+- Website: **[josiah-john.com](https://josiah-john.com)**
+- LinkedIn: **[linkedin.com/in/josiah-john](https://www.linkedin.com/in/josiah-john/)**
+- Email: **[hello@josiah-john.com](mailto:hello@josiah-john.com)**
 
 ## Disclaimer
 
