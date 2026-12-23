@@ -1,0 +1,60 @@
+# Protected Allowlist (Exact Domain Match)
+# scripts/build.py fails if any domain in sources/scam/ exactly matches an entry here.
+# Specific attacker-controlled subdomains (e.g. <bad>.firebaseio.com) remain allowed.
+
+# Indian exchanges, regulators & government portals
+bseindia.com
+cybercrime.gov.in
+indiapost.gov.in
+nseindia.com
+parivahan.gov.in
+pmkisan.gov.in
+rbi.org.in
+sebi.gov.in
+
+# Major legitimate Indian brokers & financial services
+5paisa.com
+anandrathi.com
+angelone.in
+bajajfinserv.in
+bfin.in
+bobcaps.in
+dhan.co
+fyers.in
+geojit.com
+groww.in
+hdfcsec.com
+icicidirect.com
+iiflsecurities.com
+indmoney.com
+kotaksecurities.com
+sbisecurities.in
+upstox.com
+zerodha.com
+
+# Major FIU-IND registered exchanges
+binance.com
+bybit.com
+coindcx.com
+kucoin.com
+
+# Shared platforms / infrastructure (never block wholesale at DNS level)
+api.telegram.org
+apple.com
+cloudflare.com
+discord.com
+discordapp.com
+facebook.com
+firebaseio.com
+google.com
+instagram.com
+microsoft.com
+t.me
+tawk.link
+tawk.to
+telegram.org
+trycloudflare.com
+whatsapp.com
+whatsapp.net
+x.com
+youtube.com

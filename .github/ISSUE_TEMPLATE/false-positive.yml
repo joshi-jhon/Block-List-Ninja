@@ -1,0 +1,26 @@
+name: Report a False Positive
+description: Report a legitimate domain that is mistakenly blocked.
+title: "[False Positive] "
+labels: ["false-positive"]
+body:
+  - type: input
+    id: domain
+    attributes:
+      label: Domain
+      placeholder: legitimate-site.com
+    validations:
+      required: true
+
+  - type: input
+    id: list_file
+    attributes:
+      label: List / Category File
+      placeholder: sources/scam/broker-impersonation.txt
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Why is this a legitimate domain?
+      description: Provide official links, registration details, or context.
+    validations:
+      required: true

@@ -6,6 +6,11 @@ on:
     paths:
       - "sources/**"
       - "scripts/build.py"
+  pull_request:
+    branches: [main]
+    paths:
+      - "sources/**"
+      - "scripts/build.py"
   workflow_dispatch:
 
 permissions:
@@ -23,10 +28,11 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Rebuild blocklists
+      - name: Validate & rebuild blocklists
         run: python3 scripts/build.py
 
       - name: Commit updated lists
+        if: github.event_name != 'pull_request'
         run: |
           if [ -n "$(git status --porcelain lists/)" ]; then
             git config user.name "github-actions[bot]"

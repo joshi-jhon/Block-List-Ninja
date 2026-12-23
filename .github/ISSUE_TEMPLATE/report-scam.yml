@@ -1,0 +1,41 @@
+name: Report a Scam Domain
+description: Submit a verified scam, phishing, fake crypto, or impersonation domain.
+title: "[Scam] "
+labels: ["scam-submission"]
+body:
+  - type: input
+    id: domain
+    attributes:
+      label: Domain(s)
+      description: Root domain or exact malicious subdomain (one per line, no https://).
+      placeholder: example-scam.com
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - crypto (fake crypto investment / mining)
+        - wallet-drainers
+        - dabba-trading
+        - broker-impersonation
+        - exchange-impersonation
+        - phishing-gov (e-Challan, India Post, etc.)
+        - fake-trading-platforms
+        - malicious-apk-c2 (specific attacker subdomain only)
+        - hyip-scams
+        - task-job-scams
+        - optional / rbi-unauthorised-forex
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Official Source / Evidence
+      description: Link to a regulator advisory (NSE/SEBI/ED/RBI/I4C), court order, police FIR, news report, or credible threat-intel IOC.
+      placeholder: https://...
+    validations:
+      required: true

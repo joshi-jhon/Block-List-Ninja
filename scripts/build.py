@@ -10,6 +10,7 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parent.parent
 SOURCES_DIR = REPO_ROOT / "sources" / "scam"
 OPTIONAL_DIR = SOURCES_DIR / "optional"
+ALLOWLIST_PATH = REPO_ROOT / "sources" / "allowlist.txt"
 LISTS_DIR = REPO_ROOT / "lists"
 
 DOMAIN_RE = re.compile(r"^(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,}$")
@@ -128,8 +129,15 @@ def write_bundle(name: str, title: str, description: str, domains: list[str], up
         out_path.write_text(content, encoding="utf-8")
 
 
+def read_allowlist() -> set[str]:
+    if not ALLOWLIST_PATH.exists():
+        return set()
+    return set(read_domains(ALLOWLIST_PATH))
+
+
 def main() -> None:
     updated = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    allowlist = read_allowlist()
 
     main_domains: set[str] = set()
     category_data: list[tuple[str, str, list[str]]] = []
@@ -137,6 +145,9 @@ def main() -> None:
     for slug, filename, label in MAIN_CATEGORIES:
         path = SOURCES_DIR / filename
         domains = read_domains(path)
+        blocked_safe = sorted(set(domains) & allowlist)
+        if blocked_safe:
+            raise ValueError(f"Allowlisted domain(s) found in {path}: {blocked_safe}")
         category_data.append((slug, label, domains))
         main_domains.update(domains)
 
@@ -146,6 +157,9 @@ def main() -> None:
     for slug, filename, label in OPTIONAL_CATEGORIES:
         path = OPTIONAL_DIR / filename
         domains = read_domains(path)
+        blocked_safe = sorted(set(domains) & allowlist)
+        if blocked_safe:
+            raise ValueError(f"Allowlisted domain(s) found in {path}: {blocked_safe}")
         optional_data.append((slug, label, domains))
         optional_domains.update(domains)
 
