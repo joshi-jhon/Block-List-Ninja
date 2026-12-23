@@ -1,0 +1,6 @@
+# Category: scam / fake-trading-platforms
+# Source: Verified police FIR / major Indian news reports naming exact fraudulent trading domains.
+#   - proxtrendltd.com: "Quantum AI" / Proxtrend Ltd scam (The Indian Express, 28 Sep 2026, Rs 1.94 Cr loss)
+# One domain per line. Sorted and deduplicated automatically by scripts/build.py.
+
+proxtrendltd.com

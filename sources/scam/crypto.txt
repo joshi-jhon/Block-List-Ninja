@@ -1,0 +1,37 @@
+# Category: scam / crypto
+# Sources:
+#   - Enforcement Directorate (ED) India — 26 fake crypto investment platforms (22 Dec 2025)
+#   - Enforcement Directorate (ED) India — Korvio Coin (KRO) MLM scam: korvio.io, voscrow.com
+#   - CBI / ED / Supreme Court — GainBitcoin scam: gainbitcoin.com, gbminers.com
+# One domain per line. Sorted and deduplicated automatically by scripts/build.py.
+
+bitcodeals.com
+bitleeds.com
+bitminerclub.com
+bitrobix.com
+bixotrade.org
+cryptexify.com
+cryptobrite.com
+cryptobtctrade.com
+cryptogames24hrs.com
+cubigains.com
+fincorp.com
+gainbitcoin.com
+gbminers.com
+goldbooker.com
+goldxcapital.com
+growmore.com
+hackandpool.com
+hawkchain.com
+hydrominers.com
+jumboticket.network
+korvio.io
+metaaibox.com
+mygoldrev.com
+paymara.com
+primetrades.com
+theapexpower.com
+turbominers.com
+voscrow.com
+wozur.com
+zylotrade.com

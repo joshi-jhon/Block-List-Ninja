@@ -1,0 +1,13 @@
+# Category: scam / dabba-trading
+# Source: NSE investor advisories (2025–2026) — dabba / illegal trading platforms
+# One domain per line. Sorted and deduplicated automatically by scripts/build.py.
+
+apexcapitaltrading.in
+check.taplink.site
+fina-traders.com
+gargtraders.life
+gemtrader.live
+protrader.cloud
+trade-titan.com
+tradefuturefx.com
+trademaster.life

@@ -1,0 +1,15 @@
+# Category: scam / hyip-scams
+# Source: Confirmed high-risk / unregulated HYIP (High-Yield Investment Program) and clone-template
+#         forex/crypto scam domains (and verified sibling domains).
+#   - elitesignalshub.com, elitesignallegacy.com: Unregulated signal/HYIP template clones
+#   - salvadorinvest.life: HYIP promising 15%-120% returns in 24-168 hours
+#   - solidchainfinance.com: Unregulated fake crypto/finance investment domain
+#   - topindex-fx.com, topindex.co: Unregulated offshore entity (Penelope Partnership Ltd.); WikiFX/ForexBrokerz low trust
+# One domain per line. Sorted and deduplicated automatically by scripts/build.py.
+
+elitesignallegacy.com
+elitesignalshub.com
+salvadorinvest.life
+solidchainfinance.com
+topindex-fx.com
+topindex.co

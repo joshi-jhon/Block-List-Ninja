@@ -1,177 +1,142 @@
-# India Trading / Crypto Scam Blocklist for AdGuard DNS
+# Block-List-Ninja
 
-Created: **24 Dec 2026** (Asia/Calcutta)
+![Main Scam Domains](https://img.shields.io/badge/scam%20domains-377-crimson)
+![Combined Domains](https://img.shields.io/badge/combined%20(with%20RBI)-468-orange)
+![Formats](https://img.shields.io/badge/formats-5-blue)
+![Auto Build](https://img.shields.io/badge/auto--build-GitHub%20Actions-success)
 
-This folder gives you ready-to-paste rules for [AdGuard DNS](https://adguard-dns.io/)
-to block known fake trading, crypto, forex and impersonation websites
-targeting people in India.
+Curated, category-organized DNS & AdBlock lists built for **AdGuard**, **Pi-hole**, **NextDNS**, **uBlock Origin**, **dnsmasq**, **Unbound**, and **hosts** files.
 
-## Files in this folder
+Focused on the **SCAM** category (India-targeted crypto scams, wallet drainers, dabba trading, broker/exchange impersonation, e-Challan phishing, and malicious APK C2 subdomains), structured so new categories (`ads`, `trackers`, `malware`, `phishing`) can plug straight in.
 
-| File | What to do with it |
-|---|---|
-| **`india-trading-crypto-scam-adguard.txt`** | **Main list — use this.** 351 rules. Paste into AdGuard Custom filtering rules. |
-| `optional-rbi-unauthorised-forex-adguard.txt` | **Optional, separate.** 92 RBI-listed unauthorised forex platforms. Read the warning in the file before using. |
-| `india-scam-domains-plain-list.txt` | Same domains as plain text (one per line), if you want to use them in Pi-hole, NextDNS, hosts file, etc. |
+---
 
-Rule format is AdGuard DNS syntax:
+## Quick Subscribe URLs
 
+Start with **`scam.txt`** (377 verified scam/phishing domains). Add `optional-rbi-forex.txt` only if you also want to block RBI-flagged unauthorised offshore forex platforms.
+
+| Format / Blocker | Recommended (`scam.txt` · 377) | Optional (`optional-rbi-forex.txt` · 92) | Combined (`scam-all.txt` · 468) |
+|---|---|---|---|
+| **AdGuard / uBlock** (`\|\|domain^`) | [Subscribe](https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/adguard/scam.txt) | [Subscribe](https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/adguard/optional-rbi-forex.txt) | [Subscribe](https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/adguard/scam-all.txt) |
+| **Pi-hole / Plain** (`domain`) | [Subscribe](https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/pihole/scam.txt) | [Subscribe](https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/pihole/optional-rbi-forex.txt) | [Subscribe](https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/pihole/scam-all.txt) |
+| **Hosts** (`0.0.0.0 domain`) | [Subscribe](https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/hosts/scam.txt) | [Subscribe](https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/hosts/optional-rbi-forex.txt) | [Subscribe](https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/hosts/scam-all.txt) |
+| **dnsmasq** (`local=/domain/`) | [Subscribe](https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/dnsmasq/scam.txt) | [Subscribe](https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/dnsmasq/optional-rbi-forex.txt) | [Subscribe](https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/dnsmasq/scam-all.txt) |
+| **Unbound** (`always_nxdomain`) | [Subscribe](https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/unbound/scam.txt) | [Subscribe](https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/unbound/optional-rbi-forex.txt) | [Subscribe](https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/unbound/scam-all.txt) |
+
+> **Caution on `optional-rbi-forex.txt`:** These come from the RBI Alert List of *unauthorised* forex platforms in India. **Not all are proven scams** — some are regulated offshore brokers (e.g. IG, XM, XTB, eToro, Pepperstone, Exness) or news/education sites (e.g. `fxstreet.com`).
+
+---
+
+## Setup Guides
+
+<details>
+<summary><b>Pi-hole (v5 & v6)</b></summary>
+
+1. Open Admin → **Adlists** (v5) or **Lists** (v6).
+2. Add:
+   ```text
+   https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/pihole/scam.txt
+   ```
+3. Run `pihole -g` (or **Tools → Update Gravity**).
+</details>
+
+<details>
+<summary><b>AdGuard Home & AdGuard DNS</b></summary>
+
+- **AdGuard Home:** **Filters → DNS blocklists → Add blocklist → Add a custom list** → paste:
+  ```text
+  https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/adguard/scam.txt
+  ```
+- **AdGuard DNS (`adguard-dns.io`):** Open your server profile → **Filters → Custom filtering rules** → paste the contents of `lists/adguard/scam.txt` → **Save**. *(Requires a personal profile, not just public `94.140.14.14`.)*
+</details>
+
+<details>
+<summary><b>uBlock Origin</b></summary>
+
+1. Open **Dashboard → Filter lists → Custom → Import**.
+2. Paste:
+   ```text
+   https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/adguard/scam.txt
+   ```
+3. Click **Apply changes**.
+</details>
+
+<details>
+<summary><b>NextDNS / Control D / Little Snitch / Routers</b></summary>
+
+- **NextDNS / Control D / Little Snitch:** use `lists/pihole/scam.txt`.
+- **dnsmasq / OpenWrt:** use `lists/dnsmasq/scam.txt`.
+- **Unbound:** use `lists/unbound/scam.txt`.
+- **System hosts file:** use `lists/hosts/scam.txt`.
+</details>
+
+---
+
+## Categories (`scam`)
+
+Each category is also published standalone under `lists/<format>/categories/`.
+
+| Category | Domains | Source | AdGuard | Pi-hole |
+|---|---:|---|:---:|:---:|
+| **Broker Impersonation** | 313 | NSE consolidated fake list (825 entries; subdomains collapsed, major tech/social platforms excluded) | [list](https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/adguard/categories/scam-broker-impersonation.txt) | [list](https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/pihole/categories/scam-broker-impersonation.txt) |
+| **Fake Crypto Investment** | 30 | ED India (26 platforms + Korvio Coin `korvio.io`, `voscrow.com`) & CBI/ED GainBitcoin (`gainbitcoin.com`, `gbminers.com`) | [list](https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/adguard/categories/scam-crypto.txt) | [list](https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/pihole/categories/scam-crypto.txt) |
+| **Gov / e-Challan Phishing** | 10 | Cyble CRIL & Ampcus Cyber IOCs (fake e-Challan / Parivahan card-harvesting sites) | [list](https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/adguard/categories/scam-phishing-gov.txt) | [list](https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/pihole/categories/scam-phishing-gov.txt) |
+| **Dabba / Illegal Trading** | 9 | NSE investor advisories (2025–2026) | [list](https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/adguard/categories/scam-dabba-trading.txt) | [list](https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/pihole/categories/scam-dabba-trading.txt) |
+| **Wallet Drainers** | 3 | NCTAU / I4C Advisory TAU/ADV/013 (Apr 2026) | [list](https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/adguard/categories/scam-wallet-drainers.txt) | [list](https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/pihole/categories/scam-wallet-drainers.txt) |
+| **Exchange Impersonation** | 3 | Bombay High Court order (10 Apr 2026) — *NSE v. John Doe* | [list](https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/adguard/categories/scam-exchange-impersonation.txt) | [list](https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/pihole/categories/scam-exchange-impersonation.txt) |
+| **Fake Trading Platforms (FIR/News)** | 1 | *The Indian Express* (28 Sep 2026) — "Quantum AI" (`proxtrendltd.com`) | [list](https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/adguard/categories/scam-fake-trading-platforms.txt) | [list](https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/pihole/categories/scam-fake-trading-platforms.txt) |
+| **Malicious APK C2 Subdomains** | 1 | Cyble CRIL IOC (`VAHAN PARIVAHAN.apk` OTP exfiltration subdomain only) | [list](https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/adguard/categories/scam-malicious-apk-c2.txt) | [list](https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/pihole/categories/scam-malicious-apk-c2.txt) |
+| **HYIP & Clone Scams** | 6 | Unregulated HYIP / fake signal & forex clones (`elitesignalshub.com`, `elitesignallegacy.com`, `salvadorinvest.life`, `solidchainfinance.com`, `topindex-fx.com`, `topindex.co`) | [list](https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/adguard/categories/scam-hyip-scams.txt) | [list](https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/pihole/categories/scam-hyip-scams.txt) |
+| **Telegram / Job & Task Scams** | 1 | Bengaluru ₹91L Telegram hotel-review task scam (*Times of India*: `vacationhostsprimz.com`) | [list](https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/adguard/categories/scam-task-job-scams.txt) | [list](https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/pihole/categories/scam-task-job-scams.txt) |
+| **RBI Unauthorised Forex** *(optional)* | 92 | RBI Alert List (19 Nov 2025, 95 entries) | [list](https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/adguard/categories/optional-rbi-unauthorised-forex.txt) | [list](https://raw.githubusercontent.com/joshi-jhon/Block-List-Ninja/main/lists/pihole/categories/optional-rbi-unauthorised-forex.txt) |
+
+*`yorkermarkets.com` appears in both NSE Broker Impersonation and the RBI Alert List; `scam-all.txt` deduplicates automatically (**468** unique).*
+
+---
+
+## Limits & Sideloaded APK Protection
+
+DNS blocking **cannot** stop:
+- **Malicious `.apk` files sent directly on WhatsApp/Telegram** (fake wedding invites, `mParivahan`, `e-Challan`, `PM-KISAN`, pension/life-certificate, gas bill, or fake bank APKs)
+- Fake Telegram channels, WhatsApp groups, or social media ads
+- Shared cloud infrastructure abused for OTP exfiltration (`firebaseio.com`, `api.telegram.org`) — we only block **specific attacker subdomains**, never the parent service
+- UPI / bank transfers to mule accounts
+
+**Pair this list with:**
+1. Keep **Google Play Protect** enabled and disable *"Install unknown apps"* for WhatsApp/Telegram.
+2. Enable built-in phishing & newly-registered domain filters in AdGuard / Pi-hole.
+3. Never trust guaranteed returns, pre-IPO discounts, or "tax/fee to withdraw" demands.
+
+---
+
+## Contributing & Auto-Build
+
+```text
+sources/scam/         # Single source of truth (plain domains, edit here)
+lists/<format>/       # Auto-generated blocklists (do not edit manually)
+scripts/build.py      # Validates, deduplicates, sorts & builds all 5 formats
+.github/workflows/    # Auto-rebuilds lists/ on push to sources/
+references/           # Official regulator PDFs (nse-fake-list.pdf, rbi-alert.pdf)
 ```
-||goldbooker.com^
-```
 
-`||domain^` blocks that domain **and all its subdomains** at DNS level.
-
----
-
-## How to add to AdGuard DNS (adguard-dns.io)
-
-> Note: The public AdGuard DNS IPs alone (e.g. for your phone/router) cannot
-> take custom rules. You need a personal AdGuard DNS profile/account, or
-> AdGuard Home running on your own server/router.
-
-1. Go to https://adguard-dns.io/ and sign in / create a free account.
-2. Open your DNS server / profile → **Filters** tab.
-3. Open **Custom filtering rules**.
-4. Open `india-trading-crypto-scam-adguard.txt`, copy everything, paste it in.
-5. Click **Save**.
-6. Make sure your phone / router actually uses **your** AdGuard DNS profile
-   (private DNS / DoH / dedicated IP given in your dashboard), not just
-   `94.140.14.14`.
-7. Test: try opening `https://goldbooker.com` or `https://octafx.com`
-   (optional list) — it should fail to load / be blocked in the Query Log.
-
-### AdGuard Home (self-hosted, same screens)
-Filters → Custom filtering rules → paste → Save.
-
-### Also turn ON these built-in AdGuard filters
-Scammers change domains every few days, so a static list is never enough.
-In your AdGuard profile, enable (in addition to this list):
-
-- Security / Phishing protection filters
-- DNS filter / AdGuard DNS filter
-- Suspicious domains / newly-registered domains protection, if offered
+To add domains or categories:
+1. Edit or add a `.txt` file under `sources/scam/` (one domain per line, `#` for comments).
+2. Rebuild locally (optional — GitHub Actions also runs on push to `main`):
+   ```bash
+   python3 scripts/build.py
+   ```
+3. Open a PR with an official source (regulator advisory, court order, police FIR, or credible threat-intel IOC).
 
 ---
 
-## What is in the main list (351 domains)
+## Report Scams (India)
 
-### A) ED — 26 fake crypto platforms (26 domains)
-Enforcement Directorate press release, 22 Dec 2025: a pan-India syndicate
-(4th Bloc Consultants case) running fake crypto investment websites since
-2015, promising “astronomical returns”, using photos of crypto experts/
-celebrities without permission, paying small returns first (MLM-style),
-promoting on WhatsApp/Telegram/Instagram.
-
-Examples: `goldbooker.com`, `cryptobrite.com`, `cryptexify.com`,
-`hawkchain.com`, `paymara.com`, `bitminerclub.com`, `hydrominers.com`,
-`metaaibox.com` … (full 26 in the file, Section A)
-
-### B) I4C / NCTAU Trust Wallet drainers (3 domains)
-Advisory TAU/ADV/013, 20 Apr 2026: fake “BNB Chain verification” sites that
-trick Trust Wallet / MetaMask users into signing a wallet-drainer permission.
-
-`testwallet.site`, `beptest.org`, `bep20test.com`
-
-### C) NSE dabba / illegal trading platforms (9 domains)
-Flagged in NSE investor advisories 2025–2026 for dabba trading, guaranteed
-returns and account-handling:
-
-`trademaster.life`, `gargtraders.life`, `protrader.cloud`, `gemtrader.live`,
-`trade-titan.com`, `fina-traders.com`, `tradefuturefx.com`,
-`apexcapitaltrading.in`, `check.taplink.site`
-
-### D) NSE consolidated fake impersonation websites (313 domains)
-From NSE’s official *Consolidated list of fake link/app/website based on
-impersonations received by the members* (825 entries). These are fake sites
-impersonating Zerodha, Upstox, Groww, Angel One, HDFC Securities, ICICI,
-Kotak, IIFL, Fyers, 5paisa, Geojit, SBI Securities, BobCaps, Anand Rathi,
-Dhan and others, plus fake IPO / institutional trading sites.
-
-I extracted only the **website domains**, collapsed subdomains to the root
-domain (`||root^` blocks all subdomains), and **excluded**
-WhatsApp / Telegram / Facebook / Instagram / X / YouTube / Google / Apple /
-Microsoft domains — blocking those wholesale would break legitimate apps
-and is not useful at DNS level.
-
----
-
-## Optional list: RBI unauthorised forex platforms (92 domains) — caution
-
-`optional-rbi-unauthorised-forex-adguard.txt` comes from RBI’s Alert List
-(updated 19 Nov 2025). **These are not all proven scams.** Many are large
-brokers regulated in other countries (IG, XM, XTB, eToro, Pepperstone,
-Exness, IC Markets…) but **not authorised by RBI to offer forex/CFD trading
-to Indian residents**, and sending money abroad as margin for forex trading
-is not permitted under FEMA/LRS.
-
-Use this optional file only if you want to block *all* unauthorised offshore
-forex trading in India. It will also block some news/education sites
-(e.g. `fxstreet.com`). OctaFX is in this list — ED alleges OctaFX collected
-₹800+ crore in India without RBI authorisation; OctaFX disputes the
-allegations and says it is licensed offshore.
-
-I did **not** put Binance / KuCoin in the blocklist: FIU-India blocked 9
-offshore crypto exchanges in Dec 2023 for non-registration, but Binance and
-KuCoin later registered with FIU-India (2024, after penalties) and resumed.
-Always check the current FIU/SEBI status before blocking a major exchange.
-
----
-
-## Limits — what DNS blocking cannot do
-
-- ❌ Cannot block Telegram channels, WhatsApp groups, Instagram/YouTube pages
-- ❌ Cannot block a fake trading **APK app** already installed on a phone
-- ❌ Cannot stop UPI / bank transfers to mule accounts
-- ❌ Scammers rotate domains (`.top`, `.xyz`, `.vip`, `.cc`…) quickly —
-  new fake domains will appear that are not yet on any list
-
-So also follow SEBI/NSE advice:
-
-1. Never download trading apps from WhatsApp/Telegram links — only from
-   Play Store, and only the “Verified” apps of SEBI-registered brokers.
-2. Verify any broker/adviser at sebi.gov.in → Intermediaries, and verify
-   bank account / UPI ID (`@valid`) at SEBI Check:
-   https://siportal.sebi.gov.in/intermediary/sebi-check
-3. Treat “guaranteed returns”, “institutional account”, “discounted IPO”,
-   “FPI account for Indians”, and “pay tax/fee to withdraw your profit”
-   as scam signs.
-4. Never share demat/trading login ID, password, OTP, seed phrase, or
-   private keys with anyone.
-
-## If you or someone you know already lost money
-
-1. **Call 1930 immediately** (National Cybercrime Helpline) — fast reporting
-   helps freeze funds in mule accounts.
-2. File at https://cybercrime.gov.in — preserve screenshots, app name,
-   website, phone numbers, UPI/bank details, wallet addresses.
-3. SEBI-regulated entity involved? Also file on SEBI SCORES:
-   https://scores.sebi.gov.in — and report a fake app/group to SEBI
-   Market Intelligence: https://mi.sebi.gov.in
-4. Contact your bank to freeze/alert on further transfers.
-
-## Sources (official / regulator first)
-
-- ED 26 fake crypto websites — ED press release 22 Dec 2025, reported by
-  ANI / Free Press Journal / Tribune (same 26-domain list)
-- NCTAU/I4C Advisory TAU/ADV/013 (20 Apr 2026) — Trust Wallet drainer domains
-  `testwallet.site`, `beptest.org`, `bep20test.com`
-- NSE Consolidated list of fake links/apps/websites (official NSE PDF, 825 entries)
-- NSE dabba-trading advisories 17 Sep 2025 – 12 Oct 2026 (trademaster.life,
-  gargtraders.life, protrader.cloud, trade-titan.com, fina-traders.com…)
-- SEBI advisories: impersonation on WhatsApp/Telegram, fake “institutional/
-  FPI” trading accounts, fake trading apps (2025–2026)
-- RBI Alert List of unauthorised forex platforms/ETPs (19 Nov 2025, 95 entries)
-- FIU-India action on 9 offshore VDA exchanges (28 Dec 2023); Binance/KuCoin
-  registered later in 2024
+- **Call `1930`** immediately (National Cybercrime Helpline)
+- File online at **[cybercrime.gov.in](https://cybercrime.gov.in)**
+- Report market impersonations: **[SEBI SCORES](https://scores.sebi.gov.in)** · **[SEBI Market Intelligence](https://mi.sebi.gov.in)**
+- Verify brokers & UPI IDs: **[SEBI Check](https://siportal.sebi.gov.in/intermediary/sebi-check)**
+- Tracked scam Telegram channels (for reporting, not DNS-blocked): **[references/telegram-scam-channels.md](references/telegram-scam-channels.md)**
 
 ## Disclaimer
 
-Domains were taken from the regulator/exchange sources above as of
-24 Dec 2026. A domain being on an RBI/SEBI list means unauthorised in India,
-which is not always the same as “proven fraud” — hence the separate optional
-RBI file. Check before sharing this list publicly, and update it regularly
-from NSE’s advisory page: https://www.nseindia.com/invest/advisory-for-investors
-
-This is a defensive blocklist for personal/family DNS protection, not
-legal or investment advice.
+Compiled from public regulator advisories, court orders, and threat-intelligence reports for defensive DNS protection only — not legal or investment advice. Entries on the optional RBI list are unauthorised in India, not necessarily proven fraud.

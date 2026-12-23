@@ -1,0 +1,10 @@
+! Title: Block-List-Ninja — Fake Stock Exchange Impersonation Websites (Bombay HC / NSE)
+! Description: Category list for: Fake Stock Exchange Impersonation Websites (Bombay HC / NSE).
+! Homepage: https://github.com/joshi-jhon/Block-List-Ninja
+! Format: adguard
+! Total domains: 3
+! Last updated: 2026-12-23 22:00 UTC
+!
+||nse-india.com^
+||nseservice.in^
+||nsetrend.com^

@@ -1,0 +1,8 @@
+# Category: scam / exchange-impersonation
+# Source: Bombay High Court order (10 Apr 2026) in National Stock Exchange of India Ltd. v. John Doe
+#         and related NSE brand-impersonation reporting (official domain is strictly nseindia.com).
+# One domain per line. Sorted and deduplicated automatically by scripts/build.py.
+
+nse-india.com
+nseservice.in
+nsetrend.com

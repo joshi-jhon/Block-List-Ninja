@@ -1,0 +1,9 @@
+# Category: scam / malicious-apk-c2
+# Source: Specific attacker-controlled C2 / exfiltration subdomains observed in Indian
+#         malicious APK campaigns (e.g. VAHAN PARIVAHAN.apk).
+# NOTE: Only specific subdomains are listed here — NEVER block parent shared platforms
+#       like firebaseio.com, api.telegram.org, or whatsapp.net.
+#   - numnumfour-default-rtdb.firebaseio.com: Cyble CRIL IOC (VAHAN PARIVAHAN.apk SMS/OTP exfil)
+# One domain per line. Sorted and deduplicated automatically by scripts/build.py.
+
+numnumfour-default-rtdb.firebaseio.com

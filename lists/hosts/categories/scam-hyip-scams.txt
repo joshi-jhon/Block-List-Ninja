@@ -1,0 +1,13 @@
+# Title: Block-List-Ninja — High-Risk HYIP & Clone-Template Scam Domains
+# Description: Category list for: High-Risk HYIP & Clone-Template Scam Domains.
+# Homepage: https://github.com/joshi-jhon/Block-List-Ninja
+# Format: hosts
+# Total domains: 6
+# Last updated: 2026-12-23 22:00 UTC
+#
+0.0.0.0 elitesignallegacy.com
+0.0.0.0 elitesignalshub.com
+0.0.0.0 salvadorinvest.life
+0.0.0.0 solidchainfinance.com
+0.0.0.0 topindex-fx.com
+0.0.0.0 topindex.co

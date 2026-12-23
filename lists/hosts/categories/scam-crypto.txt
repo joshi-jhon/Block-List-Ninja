@@ -1,0 +1,37 @@
+# Title: Block-List-Ninja — Fake Crypto Investment Platforms (ED India)
+# Description: Category list for: Fake Crypto Investment Platforms (ED India).
+# Homepage: https://github.com/joshi-jhon/Block-List-Ninja
+# Format: hosts
+# Total domains: 30
+# Last updated: 2026-12-23 22:00 UTC
+#
+0.0.0.0 bitcodeals.com
+0.0.0.0 bitleeds.com
+0.0.0.0 bitminerclub.com
+0.0.0.0 bitrobix.com
+0.0.0.0 bixotrade.org
+0.0.0.0 cryptexify.com
+0.0.0.0 cryptobrite.com
+0.0.0.0 cryptobtctrade.com
+0.0.0.0 cryptogames24hrs.com
+0.0.0.0 cubigains.com
+0.0.0.0 fincorp.com
+0.0.0.0 gainbitcoin.com
+0.0.0.0 gbminers.com
+0.0.0.0 goldbooker.com
+0.0.0.0 goldxcapital.com
+0.0.0.0 growmore.com
+0.0.0.0 hackandpool.com
+0.0.0.0 hawkchain.com
+0.0.0.0 hydrominers.com
+0.0.0.0 jumboticket.network
+0.0.0.0 korvio.io
+0.0.0.0 metaaibox.com
+0.0.0.0 mygoldrev.com
+0.0.0.0 paymara.com
+0.0.0.0 primetrades.com
+0.0.0.0 theapexpower.com
+0.0.0.0 turbominers.com
+0.0.0.0 voscrow.com
+0.0.0.0 wozur.com
+0.0.0.0 zylotrade.com

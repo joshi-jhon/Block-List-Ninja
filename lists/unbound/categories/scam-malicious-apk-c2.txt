@@ -1,0 +1,8 @@
+# Title: Block-List-Ninja — Malicious APK C2 / Exfiltration Subdomains (India)
+# Description: Category list for: Malicious APK C2 / Exfiltration Subdomains (India).
+# Homepage: https://github.com/joshi-jhon/Block-List-Ninja
+# Format: unbound
+# Total domains: 1
+# Last updated: 2026-12-23 22:00 UTC
+#
+local-zone: "numnumfour-default-rtdb.firebaseio.com." always_nxdomain

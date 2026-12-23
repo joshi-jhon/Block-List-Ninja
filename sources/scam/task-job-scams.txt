@@ -1,0 +1,7 @@
+# Category: scam / task-job-scams
+# Source: Verified police FIR / major Indian news reports on Telegram & WhatsApp
+#         part-time job, hotel review, and prepaid task scams.
+#   - vacationhostsprimz.com: Bengaluru software engineer Rs 91 lakh Telegram hotel-review task scam (Times of India, 2025)
+# One domain per line. Sorted and deduplicated automatically by scripts/build.py.
+
+vacationhostsprimz.com

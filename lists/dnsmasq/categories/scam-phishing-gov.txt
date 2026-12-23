@@ -1,0 +1,17 @@
+# Title: Block-List-Ninja — India Gov / e-Challan / Parivahan Phishing (Cyble CRIL)
+# Description: Category list for: India Gov / e-Challan / Parivahan Phishing (Cyble CRIL).
+# Homepage: https://github.com/joshi-jhon/Block-List-Ninja
+# Format: dnsmasq
+# Total domains: 10
+# Last updated: 2026-12-23 22:00 UTC
+#
+local=/echala.vip/
+local=/echallaxzm.vip/
+local=/echallaxzov.vip/
+local=/echallaxzrx.vip/
+local=/echallaxzv.vip/
+local=/echallaxzx.vip/
+local=/echalln.vip/
+local=/echallv.vip/
+local=/echallx.vip/
+local=/parizvaihen.icu/

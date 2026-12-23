@@ -1,0 +1,16 @@
+# Title: Block-List-Ninja — Dabba / Illegal Trading Platforms (NSE)
+# Description: Category list for: Dabba / Illegal Trading Platforms (NSE).
+# Homepage: https://github.com/joshi-jhon/Block-List-Ninja
+# Format: unbound
+# Total domains: 9
+# Last updated: 2026-12-23 22:00 UTC
+#
+local-zone: "apexcapitaltrading.in." always_nxdomain
+local-zone: "check.taplink.site." always_nxdomain
+local-zone: "fina-traders.com." always_nxdomain
+local-zone: "gargtraders.life." always_nxdomain
+local-zone: "gemtrader.live." always_nxdomain
+local-zone: "protrader.cloud." always_nxdomain
+local-zone: "trade-titan.com." always_nxdomain
+local-zone: "tradefuturefx.com." always_nxdomain
+local-zone: "trademaster.life." always_nxdomain

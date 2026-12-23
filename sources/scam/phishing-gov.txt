@@ -1,0 +1,16 @@
+# Category: scam / phishing-gov
+# Source: Cyble Research and Intelligence Labs (CRIL) & Ampcus Cyber threat intelligence reports
+#         on India e-Challan / Parivahan browser-based phishing campaigns.
+#         (Official portal is strictly echallan.parivahan.gov.in.)
+# One domain per line. Sorted and deduplicated automatically by scripts/build.py.
+
+echala.vip
+echallaxzm.vip
+echallaxzov.vip
+echallaxzrx.vip
+echallaxzv.vip
+echallaxzx.vip
+echalln.vip
+echallv.vip
+echallx.vip
+parizvaihen.icu

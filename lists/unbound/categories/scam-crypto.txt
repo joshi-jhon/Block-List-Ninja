@@ -1,0 +1,37 @@
+# Title: Block-List-Ninja — Fake Crypto Investment Platforms (ED India)
+# Description: Category list for: Fake Crypto Investment Platforms (ED India).
+# Homepage: https://github.com/joshi-jhon/Block-List-Ninja
+# Format: unbound
+# Total domains: 30
+# Last updated: 2026-12-23 22:00 UTC
+#
+local-zone: "bitcodeals.com." always_nxdomain
+local-zone: "bitleeds.com." always_nxdomain
+local-zone: "bitminerclub.com." always_nxdomain
+local-zone: "bitrobix.com." always_nxdomain
+local-zone: "bixotrade.org." always_nxdomain
+local-zone: "cryptexify.com." always_nxdomain
+local-zone: "cryptobrite.com." always_nxdomain
+local-zone: "cryptobtctrade.com." always_nxdomain
+local-zone: "cryptogames24hrs.com." always_nxdomain
+local-zone: "cubigains.com." always_nxdomain
+local-zone: "fincorp.com." always_nxdomain
+local-zone: "gainbitcoin.com." always_nxdomain
+local-zone: "gbminers.com." always_nxdomain
+local-zone: "goldbooker.com." always_nxdomain
+local-zone: "goldxcapital.com." always_nxdomain
+local-zone: "growmore.com." always_nxdomain
+local-zone: "hackandpool.com." always_nxdomain
+local-zone: "hawkchain.com." always_nxdomain
+local-zone: "hydrominers.com." always_nxdomain
+local-zone: "jumboticket.network." always_nxdomain
+local-zone: "korvio.io." always_nxdomain
+local-zone: "metaaibox.com." always_nxdomain
+local-zone: "mygoldrev.com." always_nxdomain
+local-zone: "paymara.com." always_nxdomain
+local-zone: "primetrades.com." always_nxdomain
+local-zone: "theapexpower.com." always_nxdomain
+local-zone: "turbominers.com." always_nxdomain
+local-zone: "voscrow.com." always_nxdomain
+local-zone: "wozur.com." always_nxdomain
+local-zone: "zylotrade.com." always_nxdomain

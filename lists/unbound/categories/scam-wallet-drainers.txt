@@ -1,0 +1,10 @@
+# Title: Block-List-Ninja — Crypto Wallet Drainers (I4C / NCTAU)
+# Description: Category list for: Crypto Wallet Drainers (I4C / NCTAU).
+# Homepage: https://github.com/joshi-jhon/Block-List-Ninja
+# Format: unbound
+# Total domains: 3
+# Last updated: 2026-12-23 22:00 UTC
+#
+local-zone: "bep20test.com." always_nxdomain
+local-zone: "beptest.org." always_nxdomain
+local-zone: "testwallet.site." always_nxdomain

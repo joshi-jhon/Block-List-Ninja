@@ -1,0 +1,7 @@
+# Category: scam / wallet-drainers
+# Source: NCTAU / I4C (MHA) Advisory TAU/ADV/013 (20 Apr 2026) — Trust Wallet drainer sites
+# One domain per line. Sorted and deduplicated automatically by scripts/build.py.
+
+bep20test.com
+beptest.org
+testwallet.site

@@ -1,0 +1,8 @@
+# Title: Block-List-Ninja — Telegram / WhatsApp Task & Job Scam Domains (India)
+# Description: Category list for: Telegram / WhatsApp Task & Job Scam Domains (India).
+# Homepage: https://github.com/joshi-jhon/Block-List-Ninja
+# Format: dnsmasq
+# Total domains: 1
+# Last updated: 2026-12-23 22:00 UTC
+#
+local=/vacationhostsprimz.com/
