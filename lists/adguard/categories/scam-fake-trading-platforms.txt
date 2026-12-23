@@ -4,6 +4,6 @@
 ! Maintainer: Josiah John (https://josiah-john.com)
 ! Format: adguard
 ! Total domains: 1
-! Last updated: 2026-12-23 22:49 UTC
+! Last updated: 2026-12-23 22:55 UTC
 !
 ||proxtrendltd.com^

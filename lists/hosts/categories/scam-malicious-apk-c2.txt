@@ -4,6 +4,6 @@
 # Maintainer: Josiah John (https://josiah-john.com)
 # Format: hosts
 # Total domains: 1
-# Last updated: 2026-12-23 22:49 UTC
+# Last updated: 2026-12-23 22:55 UTC
 #
 0.0.0.0 numnumfour-default-rtdb.firebaseio.com

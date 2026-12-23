@@ -4,7 +4,7 @@
 # Maintainer: Josiah John (https://josiah-john.com)
 # Format: unbound
 # Total domains: 9
-# Last updated: 2026-12-23 22:49 UTC
+# Last updated: 2026-12-23 22:55 UTC
 #
 local-zone: "apexcapitaltrading.in." always_nxdomain
 local-zone: "check.taplink.site." always_nxdomain

@@ -4,7 +4,7 @@
 # Maintainer: Josiah John (https://josiah-john.com)
 # Format: hosts
 # Total domains: 468
-# Last updated: 2026-12-23 22:49 UTC
+# Last updated: 2026-12-23 22:55 UTC
 #
 0.0.0.0 2wintrade.com
 0.0.0.0 5paisaplus.net
