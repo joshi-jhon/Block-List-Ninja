@@ -4,7 +4,7 @@
 ! Maintainer: Josiah John (https://josiah-john.com)
 ! Format: adguard
 ! Total domains: 313
-! Last updated: 2026-12-23 22:48 UTC
+! Last updated: 2026-12-23 22:49 UTC
 !
 ||5paisaplus.net^
 ||5paisapro.biz^

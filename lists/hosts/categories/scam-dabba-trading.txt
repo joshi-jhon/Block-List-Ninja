@@ -4,7 +4,7 @@
 # Maintainer: Josiah John (https://josiah-john.com)
 # Format: hosts
 # Total domains: 9
-# Last updated: 2026-12-23 22:48 UTC
+# Last updated: 2026-12-23 22:49 UTC
 #
 0.0.0.0 apexcapitaltrading.in
 0.0.0.0 check.taplink.site

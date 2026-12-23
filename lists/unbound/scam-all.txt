@@ -4,7 +4,7 @@
 # Maintainer: Josiah John (https://josiah-john.com)
 # Format: unbound
 # Total domains: 468
-# Last updated: 2026-12-23 22:48 UTC
+# Last updated: 2026-12-23 22:49 UTC
 #
 local-zone: "2wintrade.com." always_nxdomain
 local-zone: "5paisaplus.net." always_nxdomain

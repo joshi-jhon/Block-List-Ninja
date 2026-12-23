@@ -4,7 +4,7 @@
 # Maintainer: Josiah John (https://josiah-john.com)
 # Format: pihole
 # Total domains: 3
-# Last updated: 2026-12-23 22:48 UTC
+# Last updated: 2026-12-23 22:49 UTC
 #
 nse-india.com
 nseservice.in
